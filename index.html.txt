@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Keyword Counter Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Free SEO Keyword Counter</h1>
+        <textarea id="textInput" placeholder="Paste your content here..."></textarea>
+        <button onclick="countWords()">Count Words</button>
+        <h2 id="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

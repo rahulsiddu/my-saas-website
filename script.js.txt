@@ -1,0 +1,11 @@
+function countWords() {
+    let text = document.getElementById("textInput").value;
+    let words = text.trim().split(/\s+/);
+    
+    if(text === "") {
+        document.getElementById("result").innerText = "Please enter some text.";
+    } else {
+        document.getElementById("result").innerText = 
+            "Total Words: " + words.length;
+    }
+}
